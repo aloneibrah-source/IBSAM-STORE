@@ -1,0 +1,16 @@
+{
+  "name": "ibsam-md",
+  "version": "1.0.0",
+  "description": "IBSAM-MD WhatsApp Bot by Ibsam Ibrah",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Ibsam Ibrah",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "pino": "^9.0.0"
+  }
+}
