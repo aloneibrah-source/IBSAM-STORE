@@ -1,0 +1,33 @@
+{
+  "name": "IBSAM-BOT",
+  "description": "WhatsApp bot ya IBSAM",
+  "repository": "https://github.com/aloneibrah-source/IBSAM-BOT",
+  "logo": "",
+  "keywords": ["whatsapp", "bot", "nodejs"],
+  "env": {
+    "SESSION_ID": {
+      "description": "Session ID ya kuunganisha WhatsApp",
+      "required": true
+    },
+    "OWNER_NUMBER": {
+      "description": "Namba ya mmiliki, mfano 255717360461",
+      "required": true
+    },
+    "BOT_NAME": {
+      "description": "Jina la bot",
+      "value": "IBSAM BOT",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
